@@ -43,6 +43,11 @@ button,.btn{font:inherit;font-weight:700;min-height:46px;padding:10px 20px;borde
 .head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px;margin-bottom:28px}
 .film{display:block;width:100%;aspect-ratio:16/9;border-radius:14px;background:#1d0f07}
 .svc .loop{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;border:1px solid var(--line);margin-bottom:6px}
+/* live projects */
+.sites{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:36px clamp(18px,2.4vw,32px)}
+.sites a{color:inherit;text-decoration:none;display:flex;flex-direction:column;gap:8px}.sites a[hidden]{display:none}
+.sites img{display:block;width:100%;height:auto;border-radius:10px;border:1px solid var(--line);margin-bottom:6px;transition:transform .2s}.sites a:hover img{transform:translateY(-4px)}
+.sites span{margin-top:auto;font-weight:700;text-decoration:underline;text-underline-offset:4px}.sites a:hover span{text-decoration-thickness:3px}
 /* reel */
 .reel{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:14px;scrollbar-color:var(--on) transparent}
 .reel figure{margin:0;flex:none;scroll-snap-align:start;width:min(calc(var(--r)*var(--h)),86vw);--h:clamp(380px,44vw,500px)}
@@ -111,7 +116,7 @@ textarea{font:inherit;font-size:17px;width:100%;min-height:96px;padding:12px;bor
 <a href="#brief" data-pick="s-edit"><video class="loop" src="media/loop1.mp4" poster="media/loop1.jpg" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video><h3>Video editing</h3><p>Cuts, captions, colour, music, sound and end cards for ads, reels and long videos.</p><span>Add to my brief</span></a>
 <a href="#work"><video class="loop" src="media/loop2.mp4" poster="media/loop2.jpg" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video><h3>AI video generation</h3><p>Presenters, 3D characters and product scenes made without a camera crew.</p><span>Watch samples</span></a>
 <a href="#marketing"><video class="loop" src="media/loop3.mp4" poster="media/loop3.jpg" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video><h3>Performance marketing</h3><p>Ad campaigns planned, run and improved against the enquiries and sales they bring in.</p><span>See how ads work</span></a>
-<a href="#web"><video class="loop" src="media/loop4.mp4" poster="media/loop4.jpg" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video><h3>Websites and apps</h3><p>Designed and developed to work on every screen, from a single page to a full app.</p><span>Try a sample site</span></a>
+<a href="#sites"><video class="loop" src="media/loop4.mp4" poster="media/loop4.jpg" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video><h3>Websites and apps</h3><p>Designed and developed to work on every screen, from a single page to a full app.</p><span>See live projects</span></a>
 </div></section>
 
 <section class="band tint" id="compare"><div class="two mid"><div><h2>Drag to see what editing does</h2><p>The left side is the raw clip. The right side is the same moment with our cut, colour and captions, from an ad we made for Honda in Atlanta.</p><div class="row" style="margin-top:24px"><a class="btn" href="#brief" data-pick="s-edit">Add editing to my brief</a></div></div>
@@ -150,6 +155,20 @@ textarea{font:inherit;font-size:17px;width:100%;min-height:96px;padding:12px;bor
 <label><input type="radio" name="dev" id="d-phone" value="290px"><span>Phone</span></label><label><input type="radio" name="dev" id="d-tab" value="500px"><span>Tablet</span></label><label><input type="radio" name="dev" id="d-lap" value="720px" checked><span>Laptop</span></label></fieldset>
 <p class="note">Sample designs with made-up business names.</p></div>
 <div class="stage"><div class="dev" id="dev"><div class="site" id="site"></div></div></div></div></section>
+
+<section class="band" id="sites"><div class="head"><div><h2>Websites and apps we’ve built</h2><p>These are live projects. Open any of them and have a look around.</p></div>
+<fieldset class="seg" style="margin:0"><legend>Show</legend><label><input type="radio" name="kind" id="k-all" value="all" checked><span>All</span></label><label><input type="radio" name="kind" id="k-health" value="health"><span>Healthcare</span></label><label><input type="radio" name="kind" id="k-shop" value="shop"><span>Shops and brands</span></label><label><input type="radio" name="kind" id="k-soft" value="soft"><span>Software</span></label><label><input type="radio" name="kind" id="k-school" value="school"><span>School</span></label></fieldset></div>
+<div class="sites" id="sitegrid">
+<a href="https://gargjewellers.co.in/" target="_blank" rel="noopener" data-kind="shop"><img src="media/sites/garg.jpg" width="1040" height="585" loading="lazy" alt="Garg Jewellers home page"><h3>Garg Jewellers</h3><p>Online jewellery store with collections, showroom booking and a cart.</p><span>Visit the site</span></a>
+<a href="https://tikuncrm.com/" target="_blank" rel="noopener" data-kind="soft"><img src="media/sites/tikun.jpg" width="1040" height="585" loading="lazy" alt="TikunCRM home page"><h3>TikunCRM</h3><p>Web app where car dealerships manage their leads and sales.</p><span>Visit the site</span></a>
+<a href="https://domesticdial.in/" target="_blank" rel="noopener" data-kind="shop"><img src="media/sites/dial.jpg" width="1040" height="585" loading="lazy" alt="Domestic Dial home page"><h3>Domestic Dial</h3><p>Design studio site covering interiors, windows and full home handover.</p><span>Visit the site</span></a>
+<a href="https://mehtahospitalkharar.com/" target="_blank" rel="noopener" data-kind="health"><img src="media/sites/mehta.jpg" width="1040" height="585" loading="lazy" alt="Mehta Hospital home page"><h3>Mehta Hospital</h3><p>Hospital site with services, doctors and appointments.</p><span>Visit the site</span></a>
+<a href="https://mindsurve.com/" target="_blank" rel="noopener" data-kind="soft"><img src="media/sites/mindsurve.jpg" width="1040" height="585" loading="lazy" alt="MindSurve home page"><h3>MindSurve</h3><p>Research platform that shows why customers choose what they choose.</p><span>Visit the site</span></a>
+<a href="https://www.growwellschool.in/" target="_blank" rel="noopener" data-kind="school"><img src="media/sites/growwell.jpg" width="1040" height="585" loading="lazy" alt="Growwell School home page"><h3>Growwell School</h3><p>School site with admissions, events and a campus gallery.</p><span>Visit the site</span></a>
+<a href="https://www.drkpsclinic.com/" target="_blank" rel="noopener" data-kind="health"><img src="media/sites/kps.jpg" width="1040" height="585" loading="lazy" alt="Dr. KPS Clinic home page"><h3>Dr. KPS Clinic</h3><p>Clinic site with departments, doctor profiles and reviews.</p><span>Visit the site</span></a>
+<a href="https://kgffarmingindia.com/" target="_blank" rel="noopener" data-kind="shop"><img src="media/sites/kgf.jpg" width="1040" height="585" loading="lazy" alt="KGF Farming home page"><h3>KGF Farming</h3><p>Product site for organic crop care and vermicompost.</p><span>Visit the site</span></a>
+<a href="https://zivahospital.in/" target="_blank" rel="noopener" data-kind="health"><img src="media/sites/ziva.jpg" width="1040" height="585" loading="lazy" alt="Ziva Hospital home page"><h3>Ziva Hospital</h3><p>Hospital site with its team, services and visit scheduling.</p><span>Visit the site</span></a>
+</div></section>
 
 <section class="band hot" id="clients"><h2>Who we work with</h2><ul class="cl">
 <li><div><span class="big">Toyota Atlanta</span><small>Car dealership</small></div><a class="btn" href="#clip-toyota" data-clip="clip-toyota">Watch the ad</a></li>
@@ -221,6 +240,8 @@ const web=()=>{const s=sites[document.querySelector('[name=biz]:checked').value]
  $('site').innerHTML=`<nav style="color:${s.c}">${s.n}<i>${s.i.slice(0,2).join('&ensp;')}</i></nav><div class="top" style="--c:${s.c};--t:${s.t}"><svg viewBox="0 12 200 172" aria-hidden="true">${s.a}</svg><div class="tx"><b>${s.h}</b><u>${s.u}</u></div></div><div class="it" style="--c:${s.c}">${s.i.map(x=>`<span>${x}</span>`).join('')}</div>`};
 all('[name=biz],[name=dev]').forEach(i=>i.onchange=web);
 if(innerWidth<600)$('d-phone').checked=true;web();
+// live projects
+all('[name=kind]').forEach(i=>i.onchange=()=>all('#sitegrid a').forEach(a=>a.hidden=i.value!='all'&&a.dataset.kind!=i.value));
 // ad preview
 const ads={
 car:{q:'cars for sale near me',l:'Northside Motors',h:'Your next car is waiting',d:'New and used cars, with a team that replies to you.',b:'Message us',p:[['Who sees it','People nearby who are looking for their next car.'],['What they see','A short video ad that ends with a message button.'],['What we keep improving','The ads that start real conversations get more of the budget.']]},
