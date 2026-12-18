@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Our services</title>
+<meta name="claude:search" content="Interactive services one-pager or brochure for a video, AI video, performance marketing and website studio. It opens on a fast showreel. Visitors watch a 35-second animated film about the four services, drag a slider to compare raw and edited footage, play eleven sample clips, work out ad numbers, resize a sample website and build a project brief to copy. Bold orange and white layout with large type.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1c0f08);--ink:light-dark(#1d0f07,#fff3ea);--mute:light-dark(#6b5448,#cdb3a4);--line:light-dark(#e6d8cf,#4a3024);--hot:#ff5f1f;--on:#1d0f07;--tint:light-dark(#ffe6d9,#2d1a10);--tag:#ffe14a}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Archivo,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+.band{padding:clamp(44px,6vw,88px) max(16px,calc((100vw - 1240px)/2),4vw)}
+.hot{background:var(--hot);color:var(--on)}.tint{background:var(--tint)}
+h1,h2,h3,.big{font-stretch:125%;font-weight:800;line-height:1.05;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,4.6vw,56px)}h2{font-size:clamp(28px,3.6vw,44px)}h3{font-size:21px}
+p{margin:0;max-width:60ch}h2+p{margin-top:12px}
+button,.btn{font:inherit;font-weight:700;min-height:46px;padding:10px 20px;border-radius:8px;border:2px solid currentColor;background:none;color:inherit;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
+.btn.full,button.full{background:#1d0f07;color:#fff;border-color:#1d0f07}
+:root[data-theme=dark] section:not(.hot) button.full{background:var(--hot);color:var(--on)}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}.hot :focus-visible{outline-color:#fff}
+.row{display:flex;flex-wrap:wrap;gap:10px}
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center}
+.hero p{font-size:clamp(17px,1.6vw,20px);margin:18px 0 26px}
+.cmp{position:relative;aspect-ratio:4/5;width:100%;max-width:540px;max-height:82vh;margin-inline:auto;border-radius:14px;overflow:hidden;background:#1d0f07;touch-action:pan-y}
+.cmp canvas{width:100%;height:100%;display:block;object-fit:cover}
+.two.mid{align-items:center}.cmp.show video{position:static;width:100%;height:100%;opacity:1;object-fit:cover;display:block}.srb{position:absolute;right:10px;bottom:10px;display:flex;gap:8px}.srb button{background:#1d0f07;color:#fff;border:0;font-size:15px;min-height:44px;padding:8px 14px}
+.cmp:not(.show) video{position:absolute;width:1px;height:1px;opacity:0;pointer-events:none}
+.cmp input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;touch-action:pan-y}
+.bar{position:absolute;inset-block:0;left:50%;width:4px;margin-left:-2px;background:#fff;pointer-events:none}
+.bar::after{content:"";position:absolute;top:50%;left:50%;width:52px;height:52px;margin:-26px;border-radius:50%;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 52 52'%3E%3Cpath d='M20 17l-9 9 9 9M32 17l9 9-9 9' fill='none' stroke='%231d0f07' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+.cmp:has(input:focus-visible){outline:4px solid #fff;outline-offset:3px}
+.lab{position:absolute;top:12px;font-weight:700;font-size:15px;padding:4px 10px;border-radius:6px;pointer-events:none;background:#1d0f07;color:#fff}
+.lab.r{right:12px;background:var(--tag);color:#1d0f07}.lab.l{left:12px}
+#pp{position:absolute;right:10px;bottom:10px;background:#1d0f07;color:#fff;border:0;font-size:15px;min-height:44px;padding:8px 14px}
+.hint{font-size:15px!important;margin:10px auto 0!important;max-width:540px}
+/* services */
+.svc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 clamp(18px,2.4vw,36px)}
+.svc a{color:inherit;text-decoration:none;display:flex;flex-direction:column;gap:10px;padding:20px 0;border-top:3px solid var(--ink)}
+
+
+.svc span:last-child{margin-top:auto;font-weight:700;text-decoration:underline;text-underline-offset:4px}.svc a:hover span:last-child{text-decoration-thickness:3px}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px;margin-bottom:28px}
+.film{display:block;width:100%;aspect-ratio:16/9;border-radius:14px;background:#1d0f07}
+.svc .loop{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;border:1px solid var(--line);margin-bottom:6px}
+/* reel */
+.reel{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:14px;scrollbar-color:var(--on) transparent}
+.reel figure{margin:0;flex:none;scroll-snap-align:start;width:min(calc(var(--r)*var(--h)),86vw);--h:clamp(380px,44vw,500px)}
+.reel .v{position:relative;height:var(--h);border-radius:12px;overflow:hidden;background:#1d0f07}
+.reel video{width:100%;height:100%;object-fit:cover;display:block}
+.reel button{position:absolute;inset:auto auto 12px 12px;background:#fff;color:#1d0f07;border:0}
+figcaption{margin-top:10px;line-height:1.35}figcaption b{display:block}
+/* marketing */
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:clamp(28px,5vw,72px);align-items:start}
+.f{display:grid;grid-template-columns:1fr auto;gap:2px 12px;margin-top:18px}
+.f output{font-weight:800;font-variant-numeric:tabular-nums}.f input{grid-column:1/-1;width:100%;height:44px;margin:0;accent-color:var(--hot)}
+.fun{display:grid;gap:12px}
+.fun div{background:var(--hot);color:var(--on);border-radius:10px;padding:14px 10px;width:var(--w);min-width:126px;margin-inline:auto;text-align:center;transition:width .35s}
+.fun .big{display:block;font-size:clamp(28px,3.6vw,44px);font-variant-numeric:tabular-nums}
+.sum{display:flex;flex-wrap:wrap;gap:12px 40px;border-top:3px solid var(--ink);margin-top:22px;padding-top:16px}.sum b{display:block;font-size:26px;font-stretch:125%}
+.note{font-size:14px;color:var(--mute);margin-top:16px}
+/* web */
+.seg{display:flex;flex-wrap:wrap;gap:8px;border:0;padding:0;margin:0 0 14px}.seg legend{font-weight:700;margin-bottom:8px;padding:0}
+.seg label{position:relative;cursor:pointer}.seg input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.seg span{display:flex;align-items:center;min-height:44px;padding:8px 16px;border:2px solid var(--ink);border-radius:8px;font-weight:700}
+.seg input:checked+span{background:var(--ink);color:var(--bg)}.seg input:focus-visible+span{outline:3px solid var(--hot);outline-offset:3px}
+.stage{display:grid;place-items:center;min-height:560px}
+.dev{width:100%;height:540px;max-width:var(--dw);border:10px solid #1d0f07;border-radius:22px;overflow:hidden;background:#fff;color:#1b1b1b;transition:max-width .45s;container-type:inline-size;box-shadow:0 0 0 1px var(--line)}
+.site{height:100%;display:flex;flex-direction:column}
+.site nav{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 18px;font-weight:800}
+.site nav i{font-style:normal;font-weight:500;font-size:14px;display:none}
+.site .top{flex:1;display:grid;grid-template-rows:1fr auto;background:var(--c);color:var(--t);min-height:0}
+.site svg{width:100%;height:100%;min-height:0;display:block}
+.site .tx{padding:18px}.site .tx b{display:block;font-size:26px;line-height:1.08;font-weight:800;font-stretch:125%}
+.site .tx u{display:inline-block;text-decoration:none;margin-top:14px;padding:10px 16px;border-radius:6px;background:var(--t);color:var(--c);font-weight:700;font-size:15px}
+.site .it{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:12px 18px;font-size:14px;font-weight:600}.site .it span{border-top:2px solid var(--c);padding-top:6px}.site .it span:nth-child(3){display:none}
+@container(min-width:460px){.site nav i{display:inline}.site .top{grid-template:1fr/1fr 1fr;align-items:center}.site .tx{order:-1;padding:24px}.site .it{grid-template-columns:1fr 1fr 1fr}.site .it span:nth-child(3){display:block}}
+@container(min-width:640px){.site .tx b{font-size:34px}}
+/* clients */
+.cl{list-style:none;margin:28px 0 0;padding:0}
+.cl li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 20px;align-items:center;min-height:76px;padding:12px 0;border-top:2px solid var(--on)}
+.cl .big{font-size:clamp(25px,4.3vw,50px)}.cl small{font-size:16px;display:block;margin-top:4px}
+.cl a{border-color:var(--on)}.cl a:hover{background:var(--on);color:#fff}
+/* brief */
+.seg.many{margin:0 0 24px}
+.out{background:var(--hot);color:var(--on);border-radius:14px;padding:clamp(20px,3vw,36px)}
+.out pre{font:inherit;white-space:pre-wrap;margin:16px 0 22px;overflow-wrap:anywhere}
+.out .big{font-size:clamp(28px,3.4vw,42px)}
+#ok{min-height:1.5em;margin-top:10px;font-weight:700}
+#contact:empty{display:none}#contact{margin-top:12px;font-weight:700}
+textarea{font:inherit;font-size:17px;width:100%;min-height:96px;padding:12px;border:2px solid var(--ink);border-radius:8px;background:var(--bg);color:var(--ink);margin-top:8px}
+@media(max-width:900px){.svc{grid-template-columns:1fr 1fr}.two{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.hero{grid-template-columns:minmax(0,1fr)}.row .btn{flex:1 1 auto}}
+@media(max-width:420px){.svc{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style></head><body>
+<main>
+<section class="band hot"><div class="hero">
+<div><h1>Video, ads and websites that sell what you do</h1>
+<p>We edit footage, create videos with AI, run ad campaigns and build websites and apps. Starter packages are available.</p>
+<div class="row"><a class="btn full" href="#brief">Build your brief</a><a class="btn" href="#services">See what we do</a></div></div>
+<div><div class="cmp show"><video id="sr" src="media/showreel.mp4" poster="media/showreel.jpg" muted loop playsinline preload="auto" aria-label="Showreel of our videos for car dealerships, a jeweller, a wall art brand, software, events and animated stories"></video><div class="srb"><button id="srs">Sound on</button><button id="srp">Pause</button></div></div>
+<p class="hint">Real videos we made, in 21 seconds.</p></div>
+</div></section>
+
+<section class="band" id="services"><div class="head"><div><h2>What we do, in 35 seconds</h2><p>Follow one car dealership from raw footage to a booked visit.</p></div></div>
+<video id="film" class="film" src="media/what-we-do.mp4" poster="media/what-we-do.jpg" controls playsinline preload="metadata" aria-label="Animated film: raw footage is edited into an ad, AI creates new scenes, the ad reaches the right people, and they book on a website"></video>
+<div class="head" style="margin-top:clamp(44px,6vw,80px)"><h2>Four services, one team</h2><button id="anim">Pause animations</button></div><div class="svc">
+<a href="#brief" data-pick="s-edit"><video class="loop" src="media/loop1.mp4" poster="media/loop1.jpg" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video><h3>Video editing</h3><p>Cuts, captions, colour, music, sound and end cards for ads, reels and long videos.</p><span>Add to my brief</span></a>
+<a href="#work"><video class="loop" src="media/loop2.mp4" poster="media/loop2.jpg" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video><h3>AI video generation</h3><p>Presenters, 3D characters and product scenes made without a camera crew.</p><span>Watch samples</span></a>
+<a href="#marketing"><video class="loop" src="media/loop3.mp4" poster="media/loop3.jpg" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video><h3>Performance marketing</h3><p>Ad campaigns planned, run and improved against the enquiries and sales they bring in.</p><span>Try the calculator</span></a>
+<a href="#web"><video class="loop" src="media/loop4.mp4" poster="media/loop4.jpg" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video><h3>Websites and apps</h3><p>Designed and developed to work on every screen, from a single page to a full app.</p><span>Try a sample site</span></a>
+</div></section>
+
+<section class="band tint" id="compare"><div class="two mid"><div><h2>Drag to see what editing does</h2><p>The left side is the raw clip. The right side is the same moment with our cut, colour and captions, from an ad we made for Honda in Atlanta.</p><div class="row" style="margin-top:24px"><a class="btn" href="#brief" data-pick="s-edit">Add editing to my brief</a></div></div>
+<div><div class="cmp"><canvas id="cv" width="720" height="900" role="img" aria-label="Honda dealership ad, unedited footage on the left and the finished edit on the right"></canvas>
+<video id="cmpv" src="media/compare.mp4" muted loop playsinline preload="auto"></video>
+<div class="bar" id="bar"></div><span class="lab l">Raw clip</span><span class="lab r">Our edit</span>
+<input type="range" id="cmp" min="0" max="100" value="30" aria-label="Compare raw clip with our edit"><button id="pp">Pause</button></div>
+</div></div></section>
+
+<section class="band hot" id="work"><div class="head"><div><h2>Press play on our work</h2><p>Short clips from finished videos. Sound on.</p></div>
+<div class="row"><button id="prev">Previous</button><button id="next">Next</button></div></div>
+<div class="reel" id="reel" tabindex="0" aria-label="Video samples">
+<figure id="clip-ford" style="--r:1.5"><div class="v"><video src="media/ford.mp4" poster="media/ford.jpg" playsinline preload="none"></video><button>Play</button></div><figcaption><b>Ford Atlanta</b>Dealership ad in Spanish</figcaption></figure>
+<figure id="clip-toyota" style="--r:.5625"><div class="v"><video src="media/toyota.mp4" poster="media/toyota.jpg" playsinline preload="none"></video><button>Play</button></div><figcaption><b>Toyota Atlanta</b>AI dealership ad in Spanish</figcaption></figure>
+<figure id="clip-wallart" style="--r:.5625"><div class="v"><video src="media/wallart.mp4" poster="media/wallart.jpg" playsinline preload="none"></video><button>Play</button></div><figcaption><b>RColorcraft</b>Luxury wall art campaign</figcaption></figure>
+<figure id="clip-jeweller" style="--r:.5625"><div class="v"><video src="media/jeweller.mp4" poster="media/jeweller.jpg" playsinline preload="none"></video><button>Play</button></div><figcaption><b>Lakshmi Jewellers</b>Festive showroom film</figcaption></figure>
+<figure id="clip-shortfilm" style="--r:1.5"><div class="v"><video src="media/shortfilm.mp4" poster="media/shortfilm.jpg" playsinline preload="none"></video><button>Play</button></div><figcaption><b>Cinematic short film</b>Emotional story made with AI</figcaption></figure>
+<figure id="clip-event" style="--r:.5625"><div class="v"><video src="media/event.mp4" poster="media/event.jpg" playsinline preload="none"></video><button>Play</button></div><figcaption><b>Nuvia Ontario</b>AI-made event film</figcaption></figure>
+<figure id="clip-diwali" style="--r:.5625"><div class="v"><video src="media/diwali.mp4" poster="media/diwali.jpg" playsinline preload="none"></video><button>Play</button></div><figcaption><b>Diwali story</b>Illustrated animated film</figcaption></figure>
+<figure id="clip-visiblo" style="--r:.5625"><div class="v"><video src="media/visiblo.mp4" poster="media/visiblo.jpg" playsinline preload="none"></video><button>Play</button></div><figcaption><b>Visiblo</b>Animated product promo</figcaption></figure>
+<figure id="clip-mindsurve" style="--r:.5625"><div class="v"><video src="media/mindsurve.mp4" poster="media/mindsurve.jpg" playsinline preload="none"></video><button>Play</button></div><figcaption><b>MindSurve</b>Motion graphics explainer</figcaption></figure>
+<figure id="clip-student" style="--r:1.5"><div class="v"><video src="media/student.mp4" poster="media/student.jpg" playsinline preload="none"></video><button>Play</button></div><figcaption><b>3D money series</b>Animated explainer in Hinglish</figcaption></figure>
+<figure id="clip-marble" style="--r:.5625"><div class="v"><video src="media/marble.mp4" poster="media/marble.jpg" playsinline preload="none"></video><button>Play</button></div><figcaption><b>Marble showroom</b>AI video with a talking mascot</figcaption></figure>
+</div></section>
+
+<section class="band" id="marketing"><div class="two"><div><h2>See what your ad budget has to do</h2><p>Move the sliders to your own numbers. Our job is to push the cost per click down and the other rates up.</p>
+<div class="f"><label for="bud">Monthly ad budget</label><output id="o-bud"></output><input type="range" id="bud" min="100" max="10000" step="100" value="1500"></div>
+<div class="f"><label for="cpc">Cost per click</label><output id="o-cpc"></output><input type="range" id="cpc" min="0.1" max="10" step="0.1" value="1.5"></div>
+<div class="f"><label for="enq">Visitors who enquire</label><output id="o-enq"></output><input type="range" id="enq" min="1" max="30" step="1" value="6"></div>
+<div class="f"><label for="buy">Enquiries who buy</label><output id="o-buy"></output><input type="range" id="buy" min="1" max="60" step="1" value="15"></div></div>
+<div><div class="fun" id="fun" aria-live="polite"></div><div class="sum" id="sum"></div><p class="note">Starting values are examples. This is arithmetic on the numbers you choose, not a forecast or a promise of results.</p></div></div></section>
+
+<section class="band tint" id="web"><div class="two"><div><h2>One website, every screen</h2><p>Pick a business and a screen. The layout rearranges itself, the way yours will.</p>
+<fieldset class="seg" style="margin-top:26px"><legend>Business</legend>
+<label><input type="radio" name="biz" id="b-jewel" value="jewel" checked><span>Jeweller</span></label><label><input type="radio" name="biz" id="b-doc" value="doc"><span>Doctor</span></label><label><input type="radio" name="biz" id="b-car" value="car"><span>Dealership</span></label></fieldset>
+<fieldset class="seg"><legend>Screen</legend>
+<label><input type="radio" name="dev" id="d-phone" value="290px"><span>Phone</span></label><label><input type="radio" name="dev" id="d-tab" value="500px"><span>Tablet</span></label><label><input type="radio" name="dev" id="d-lap" value="720px" checked><span>Laptop</span></label></fieldset>
+<p class="note">Sample designs with made-up business names.</p></div>
+<div class="stage"><div class="dev" id="dev"><div class="site" id="site"></div></div></div></div></section>
+
+<section class="band hot" id="clients"><h2>Who we work with</h2><ul class="cl">
+<li><div><span class="big">Toyota Atlanta</span><small>Car dealership</small></div><a class="btn" href="#clip-toyota" data-clip="clip-toyota">Watch the ad</a></li>
+<li><div><span class="big">Ford Atlanta</span><small>Car dealership</small></div><a class="btn" href="#clip-ford" data-clip="clip-ford">Watch the ad</a></li>
+<li><div><span class="big">Honda Atlanta</span><small>Car dealership</small></div><a class="btn" href="#cmp" data-top>Compare the edit</a></li>
+<li><div><span class="big">Visiblo</span><small>AI visibility software</small></div><a class="btn" href="#clip-visiblo" data-clip="clip-visiblo">Watch the promo</a></li>
+<li><div><span class="big">Global Syndicate Finance</span><small>Finance company</small></div></li>
+<li><div><span class="big">Jewellers and doctors</span><small>And many more businesses</small></div><a class="btn" href="#clip-jeweller" data-clip="clip-jeweller">Watch a film</a></li>
+</ul></section>
+
+<section class="band" id="brief"><div class="two"><div><h2>Build your brief</h2><p style="margin-bottom:26px">Tick what you need and we’ll have enough to start the conversation.</p>
+<fieldset class="seg many"><legend>What do you need?</legend>
+<label><input type="checkbox" id="s-edit" value="Video editing" checked><span>Video editing</span></label><label><input type="checkbox" id="s-ai" value="AI video generation"><span>AI video</span></label><label><input type="checkbox" id="s-mkt" value="Performance marketing"><span>Performance marketing</span></label><label><input type="checkbox" id="s-web" value="Website or app"><span>Website or app</span></label></fieldset>
+<fieldset class="seg many"><legend>Your business</legend>
+<label><input type="radio" name="ind" id="i-car" value="a car dealership"><span>Dealership</span></label><label><input type="radio" name="ind" id="i-jewel" value="a jewellery business"><span>Jeweller</span></label><label><input type="radio" name="ind" id="i-doc" value="a medical practice"><span>Doctor</span></label><label><input type="radio" name="ind" id="i-fin" value="a finance company"><span>Finance</span></label><label><input type="radio" name="ind" id="i-oth" value="" checked><span>Something else</span></label></fieldset>
+<label for="more"><b>Anything else we should know?</b></label><textarea id="more" placeholder="Deadline, links, number of videos"></textarea></div>
+<div class="out"><div class="big" id="btitle"></div><pre id="msg"></pre><button class="full" id="copy">Copy brief</button><p id="ok" role="status"></p><p>Paste it in a reply to whoever sent you this page.</p><p id="contact"></p></div></div></section>
+</main>
+<script>
+{
+// Add your details here and they appear under the brief, e.g. 'WhatsApp +1 555 0100'
+const CONTACT='';
+const $=i=>document.getElementById(i),all=s=>[...document.querySelectorAll(s)],calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+$('contact').textContent=CONTACT;
+// compare
+let held=false;const v=$('cmpv'),cx=$('cv').getContext('2d'),poster=new Image();let src=poster;
+const draw=()=>{const x=$('cmp').value/100*720;$('bar').style.left=$('cmp').value+'%';
+ if(v.readyState>1)src=v;if(src===poster&&!poster.naturalWidth)return;
+ cx.drawImage(src,720,0,720,900,0,0,720,900);if(x>0)cx.drawImage(src,0,0,x,900,0,0,x,900)};
+poster.onload=draw;poster.src='media/compare.jpg';$('cmp').oninput=draw;
+const loop=()=>{draw();if(!v.paused)requestAnimationFrame(loop)};
+const lab=()=>$('pp').textContent=v.paused?'Play':'Pause';
+v.onplay=()=>{lab();loop()};v.onpause=lab;v.onseeked=draw;
+$('pp').onclick=()=>{held=!v.paused;v.paused?v.play().catch(()=>{}):v.pause()};
+lab();
+// showreel
+const sr=$('sr'),srl=()=>{$('srp').textContent=sr.paused?'Play':'Pause';$('srs').textContent=sr.muted?'Sound on':'Sound off'};
+sr.onplay=sr.onpause=sr.onvolumechange=srl;$('srp').onclick=()=>sr.paused?sr.play().catch(()=>{}):sr.pause();
+$('srs').onclick=()=>{sr.muted=!sr.muted;if(!sr.muted){stop();sr.play().catch(()=>{})}};
+new IntersectionObserver(([e])=>{if(!e.isIntersecting)v.pause();else if(!calm&&!held)v.play().catch(()=>{})},{threshold:.2}).observe(v.parentNode);
+srl();if(!calm)sr.play().catch(()=>{});
+// reel
+const figs=all('#reel figure');
+const stop=()=>{figs.forEach(f=>f.querySelector('video').pause());$('film').pause()};
+$('film').onplay=()=>{sr.muted=true;figs.forEach(f=>f.querySelector('video').pause())};
+figs.forEach(f=>{const m=f.querySelector('video'),b=f.querySelector('button'),name=f.querySelector('b').textContent;
+ b.setAttribute('aria-label','Play '+name);
+ const go=()=>{if(m.paused){stop();sr.muted=true;m.play().catch(()=>{})}else m.pause()};b.onclick=m.onclick=go;
+ m.onplay=()=>{b.textContent='Pause';b.setAttribute('aria-label','Pause '+name)};m.onpause=()=>{b.textContent='Play';b.setAttribute('aria-label','Play '+name)};m.onended=()=>m.load()});
+const step=d=>$('reel').scrollBy({left:d*$('reel').clientWidth*.7,behavior:calm?'auto':'smooth'});
+$('prev').onclick=()=>step(-1);$('next').onclick=()=>step(1);
+$('reel').onkeydown=e=>{const d={ArrowLeft:-1,ArrowRight:1}[e.key];if(d){e.preventDefault();step(d)}};
+all('[data-clip]').forEach(a=>a.onclick=e=>{e.preventDefault();const f=$(a.dataset.clip);stop();sr.muted=true;f.scrollIntoView({block:'center',inline:'start',behavior:calm?'auto':'smooth'});f.querySelector('video').play().catch(()=>{})});
+all('[data-top]').forEach(a=>a.onclick=e=>{e.preventDefault();$('cmp').scrollIntoView({block:'center',behavior:calm?'auto':'smooth'});$('cmp').focus({preventScroll:true})});
+// service animations play only while on screen
+const loops=all('.loop'),seen=new Set();let moving=!calm;
+const sync=()=>{loops.forEach(l=>moving&&seen.has(l)?l.play().catch(()=>{}):l.pause());$('anim').textContent=moving?'Pause animations':'Play animations'};
+const io=new IntersectionObserver(es=>{es.forEach(e=>e.isIntersecting?seen.add(e.target):seen.delete(e.target));sync()},{threshold:.25});
+loops.forEach(l=>io.observe(l));$('anim').onclick=()=>{moving=!moving;sync()};sync();
+// calculator
+const n=(x,d=0)=>x.toLocaleString('en-US',{maximumFractionDigits:d,minimumFractionDigits:d});
+const calc=()=>{const [b,c,e,y]=['bud','cpc','enq','buy'].map(i=>+$(i).value);
+ $('o-bud').value='$'+n(b);$('o-cpc').value='$'+n(c,2);$('o-enq').value=e+'%';$('o-buy').value=y+'%';
+ const k=b/c,q=k*e/100,s=q*y/100,f=x=>n(x,x<10?1:0);
+ $('fun').innerHTML=[['Clicks',k,100],['Enquiries',q,40+e],['Customers',s,28+y*.2]].map(([l,x,w])=>`<div style="--w:${w}%"><span class="big">${f(x)}</span>${l}</div>`).join('');
+ $('sum').innerHTML=`<div><b>$${n(b/q,2)}</b>per enquiry</div><div><b>$${n(b/s,2)}</b>per customer</div>`};
+['bud','cpc','enq','buy'].forEach(i=>$(i).oninput=calc);calc();
+// sample site
+const sites={
+jewel:{n:'Aurelle',c:'#5a1030',t:'#ffe9d6',h:'Rings made for the day you’ll remember',u:'Book a viewing',i:['Engagement','Necklaces','Custom orders'],
+ a:'<circle cx="100" cy="122" r="50" fill="none" stroke="#b97f2c" stroke-width="13"/><circle cx="100" cy="120" r="50" fill="none" stroke="#f3c768" stroke-width="8"/><path d="M74 42h52l18 20-44 40-44-40z" fill="#d8f1ff"/><path d="M74 42l10 20 16-20 16 20 10-20zM56 62h28l16 40z" fill="#fff"/><path d="M116 62h28l-44 40z" fill="#94cfee"/>'},
+doc:{n:'Dr. Maya Lin',c:'#0d5c63',t:'#eafffb',h:'See a doctor this week, without the wait',u:'Book a visit',i:['Check-ups','Children','Online visits'],
+ a:'<path d="M62 30v42a30 30 0 0 0 60 0V30" fill="none" stroke="#eafffb" stroke-width="9" stroke-linecap="round"/><path d="M92 102v28a30 30 0 0 0 60 0v-18" fill="none" stroke="#7fd8cf" stroke-width="9" stroke-linecap="round"/><circle cx="152" cy="98" r="18" fill="#eafffb"/><circle cx="152" cy="98" r="9" fill="#ff8a70"/><path d="M54 30h16M114 30h16" stroke="#ff8a70" stroke-width="11" stroke-linecap="round"/>'},
+car:{n:'Northside Motors',c:'#1f3fae',t:'#fff',h:'Find your next car and drive it today',u:'See cars in stock',i:['New','Used','Financing'],
+ a:'<ellipse cx="100" cy="143" rx="90" ry="8" fill="#142b7d"/><path d="M14 112q2-20 26-23l24-4q18-27 44-27h18q24 0 38 29 22 3 24 20v22q0 8-8 8H22q-8 0-8-8z" fill="#ff6b4a"/><path d="M74 85q13-18 32-18h2v20H74zM116 67h10q15 0 25 20h-35z" fill="#cfe6ff"/><path d="M14 118h174v11q0 8-8 8H22q-8 0-8-8z" fill="#d94a2b"/><circle cx="54" cy="134" r="18" fill="#101a3d"/><circle cx="54" cy="134" r="8" fill="#dfe6f5"/><circle cx="148" cy="134" r="18" fill="#101a3d"/><circle cx="148" cy="134" r="8" fill="#dfe6f5"/><path d="M176 98h11v9h-13z" fill="#fff0b0"/>'}};
+const web=()=>{const s=sites[document.querySelector('[name=biz]:checked').value];$('dev').style.setProperty('--dw',document.querySelector('[name=dev]:checked').value);
+ $('site').innerHTML=`<nav style="color:${s.c}">${s.n}<i>${s.i.slice(0,2).join('&ensp;')}</i></nav><div class="top" style="--c:${s.c};--t:${s.t}"><svg viewBox="0 10 200 160" aria-hidden="true">${s.a}</svg><div class="tx"><b>${s.h}</b><u>${s.u}</u></div></div><div class="it" style="--c:${s.c}">${s.i.map(x=>`<span>${x}</span>`).join('')}</div>`};
+all('[name=biz],[name=dev]').forEach(i=>i.onchange=web);
+if(innerWidth<600)$('d-phone').checked=true;web();
+// brief
+const brief=()=>{const p=all('.many [type=checkbox]:checked'),ind=document.querySelector('[name=ind]:checked').value,more=$('more').value.trim();
+ $('btitle').textContent=p.length?'Your brief':'Pick a service';
+ $('msg').textContent=p.length?`Hi, ${ind?`I run ${ind} and `:''}I’m interested in:\n${p.map(x=>'• '+x.value).join('\n')}${more?'\n\n'+more:''}\n\nCan you send me the next steps?`:'Tick at least one service to write your brief.';
+ $('copy').disabled=!p.length;$('ok').textContent=''};
+all('.many input').forEach(i=>i.onchange=brief);$('more').oninput=brief;brief();
+all('[data-pick]').forEach(a=>a.addEventListener('click',()=>{$(a.dataset.pick).checked=true;brief()}));
+$('copy').onclick=async()=>{try{await navigator.clipboard.writeText($('msg').textContent);$('ok').textContent='Copied. Now paste it in your reply.'}catch{getSelection().selectAllChildren($('msg'));$('ok').textContent='Text selected. Press copy on your device.'}};
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body></html>
