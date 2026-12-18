@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>LCTech services</title>
-<meta name="claude:search" content="Interactive services one-pager or brochure for a video, AI video, performance marketing and website studio. It opens on a fast showreel. Visitors watch a 35-second animated film about the four services, drag a slider to compare raw and edited footage, play eleven sample clips, pick a goal to preview a sample ad, resize a sample website and build a project brief to copy. Bold orange and white layout with large type.">
+<meta name="claude:search" content="Interactive services one-pager or brochure for a video, AI video, performance marketing and website studio. It opens on a fast showreel. Visitors watch a 35-second animated film about the four services, drag a slider to compare raw and edited footage, play eleven sample clips, pick a goal to preview a sample ad, open live website projects and build a project brief to copy. Bold orange and white layout with large type.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#1c0f08);--ink:light-dark(#1d0f07,#fff3ea);--mute:light-dark(#6b5448,#cdb3a4);--line:light-dark(#e6d8cf,#4a3024);--hot:#ff5f1f;--on:#1d0f07;--tint:light-dark(#ffe6d9,#2d1a10);--tag:#ffe14a}
@@ -74,18 +74,6 @@ figcaption{margin-top:10px;line-height:1.35}figcaption b{display:block}
 .seg label{position:relative;cursor:pointer}.seg input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
 .seg span{display:flex;align-items:center;min-height:44px;padding:8px 16px;border:2px solid var(--ink);border-radius:8px;font-weight:700}
 .seg input:checked+span{background:var(--ink);color:var(--bg)}.seg input:focus-visible+span{outline:3px solid var(--hot);outline-offset:3px}
-.stage{display:grid;place-items:center;min-height:560px}
-.dev{width:100%;height:540px;max-width:var(--dw);border:10px solid #1d0f07;border-radius:22px;overflow:hidden;background:#fff;color:#1b1b1b;transition:max-width .45s;container-type:inline-size;box-shadow:0 0 0 1px var(--line)}
-.site{height:100%;display:flex;flex-direction:column}
-.site nav{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 18px;font-weight:800}
-.site nav i{font-style:normal;font-weight:500;font-size:14px;display:none}
-.site .top{flex:1;display:grid;grid-template-rows:1fr auto;background:var(--c);color:var(--t);min-height:0}
-.site svg{width:100%;height:100%;min-height:0;display:block}
-.site .tx{padding:18px}.site .tx b{display:block;font-size:26px;line-height:1.08;font-weight:800;font-stretch:125%}
-.site .tx u{display:inline-block;text-decoration:none;margin-top:14px;padding:10px 16px;border-radius:6px;background:var(--t);color:var(--c);font-weight:700;font-size:15px}
-.site .it{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:12px 18px;font-size:14px;font-weight:600}.site .it span{border-top:2px solid var(--c);padding-top:6px}.site .it span:nth-child(3){display:none}
-@container(min-width:460px){.site nav i{display:inline}.site .top{grid-template:1fr/1fr 1fr;align-items:center}.site .tx{order:-1;padding:24px}.site .it{grid-template-columns:1fr 1fr 1fr}.site .it span:nth-child(3){display:block}}
-@container(min-width:640px){.site .tx b{font-size:34px}}
 /* clients */
 .cl{list-style:none;margin:28px 0 0;padding:0}
 .cl li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 20px;align-items:center;min-height:76px;padding:12px 0;border-top:2px solid var(--on)}
@@ -151,15 +139,7 @@ textarea{font:inherit;font-size:17px;width:100%;min-height:96px;padding:12px;bor
 <dl class="plan" id="plan" aria-live="polite"></dl></div>
 <div class="adbox"><div class="ad" id="ad"></div><p class="note">Sample ads with made-up business names.</p></div></div></section>
 
-<section class="band tint" id="web"><div class="two"><div><h2>One website, every screen</h2><p>Pick a business and a screen. The layout rearranges itself, the way yours will.</p>
-<fieldset class="seg" style="margin-top:26px"><legend>Business</legend>
-<label><input type="radio" name="biz" id="b-jewel" value="jewel" checked><span>Jeweller</span></label><label><input type="radio" name="biz" id="b-doc" value="doc"><span>Doctor</span></label><label><input type="radio" name="biz" id="b-car" value="car"><span>Dealership</span></label></fieldset>
-<fieldset class="seg"><legend>Screen</legend>
-<label><input type="radio" name="dev" id="d-phone" value="290px"><span>Phone</span></label><label><input type="radio" name="dev" id="d-tab" value="500px"><span>Tablet</span></label><label><input type="radio" name="dev" id="d-lap" value="720px" checked><span>Laptop</span></label></fieldset>
-<p class="note">Sample designs with made-up business names.</p></div>
-<div class="stage"><div class="dev" id="dev"><div class="site" id="site"></div></div></div></div></section>
-
-<section class="band" id="sites"><div class="head"><div><h2>Websites and apps we’ve built</h2><p>These are live projects. Open any of them and have a look around.</p></div>
+<section class="band tint" id="sites"><div class="head"><div><h2>Websites and apps we’ve built</h2><p>These are live projects. Open any of them and have a look around.</p></div>
 <fieldset class="seg" style="margin:0"><legend>Show</legend><label><input type="radio" name="kind" id="k-all" value="all" checked><span>All</span></label><label><input type="radio" name="kind" id="k-health" value="health"><span>Healthcare</span></label><label><input type="radio" name="kind" id="k-shop" value="shop"><span>Shops and brands</span></label><label><input type="radio" name="kind" id="k-soft" value="soft"><span>Software</span></label><label><input type="radio" name="kind" id="k-school" value="school"><span>School</span></label></fieldset></div>
 <div class="sites" id="sitegrid">
 <a href="https://gargjewellers.co.in/" target="_blank" rel="noopener" data-kind="shop"><img src="media/sites/garg.jpg" width="1040" height="585" loading="lazy" alt="Garg Jewellers home page"><h3>Garg Jewellers</h3><p>Online jewellery store with collections, showroom booking and a cart.</p><span>Visit the site</span></a>
@@ -229,18 +209,14 @@ const loops=all('.loop'),seen=new Set();let moving=!calm;
 const sync=()=>{loops.forEach(l=>moving&&seen.has(l)?l.play().catch(()=>{}):l.pause());$('anim').textContent=moving?'Pause animations':'Play animations'};
 const io=new IntersectionObserver(es=>{es.forEach(e=>e.isIntersecting?seen.add(e.target):seen.delete(e.target));sync()},{threshold:.25});
 loops.forEach(l=>io.observe(l));$('anim').onclick=()=>{moving=!moving;sync()};sync();
-// sample site
+// colours and drawings for the sample ads
 const sites={
-jewel:{n:'Aurelle',c:'#5a1030',t:'#ffe9d6',h:'Rings made for the day you’ll remember',u:'Book a viewing',i:['Engagement','Necklaces','Custom orders'],
+jewel:{c:'#5a1030',t:'#ffe9d6',
  a:'<circle cx="100" cy="122" r="50" fill="none" stroke="#b97f2c" stroke-width="13"/><circle cx="100" cy="120" r="50" fill="none" stroke="#f3c768" stroke-width="8"/><path d="M74 42h52l18 20-44 40-44-40z" fill="#d8f1ff"/><path d="M74 42l10 20 16-20 16 20 10-20zM56 62h28l16 40z" fill="#fff"/><path d="M116 62h28l-44 40z" fill="#94cfee"/>'},
-doc:{n:'Dr. Maya Lin',c:'#0d5c63',t:'#eafffb',h:'See a doctor this week, without the wait',u:'Book a visit',i:['Check-ups','Children','Online visits'],
+doc:{c:'#0d5c63',t:'#eafffb',
  a:'<path d="M62 30v42a30 30 0 0 0 60 0V30" fill="none" stroke="#eafffb" stroke-width="9" stroke-linecap="round"/><path d="M92 102v28a30 30 0 0 0 60 0v-18" fill="none" stroke="#7fd8cf" stroke-width="9" stroke-linecap="round"/><circle cx="152" cy="98" r="18" fill="#eafffb"/><circle cx="152" cy="98" r="9" fill="#ff8a70"/><path d="M54 30h16M114 30h16" stroke="#ff8a70" stroke-width="11" stroke-linecap="round"/>'},
-car:{n:'Northside Motors',c:'#1f3fae',t:'#fff',h:'Find your next car and drive it today',u:'See cars in stock',i:['New','Used','Financing'],
+car:{c:'#1f3fae',t:'#fff',
  a:'<ellipse cx="100" cy="143" rx="90" ry="8" fill="#142b7d"/><path d="M14 112q2-20 26-23l24-4q18-27 44-27h18q24 0 38 29 22 3 24 20v22q0 8-8 8H22q-8 0-8-8z" fill="#ff6b4a"/><path d="M74 85q13-18 32-18h2v20H74zM116 67h10q15 0 25 20h-35z" fill="#cfe6ff"/><path d="M14 118h174v11q0 8-8 8H22q-8 0-8-8z" fill="#d94a2b"/><circle cx="54" cy="134" r="18" fill="#101a3d"/><circle cx="54" cy="134" r="8" fill="#dfe6f5"/><circle cx="148" cy="134" r="18" fill="#101a3d"/><circle cx="148" cy="134" r="8" fill="#dfe6f5"/><path d="M176 98h11v9h-13z" fill="#fff0b0"/>'}};
-const web=()=>{const s=sites[document.querySelector('[name=biz]:checked').value];$('dev').style.setProperty('--dw',document.querySelector('[name=dev]:checked').value);
- $('site').innerHTML=`<nav style="color:${s.c}">${s.n}<i>${s.i.slice(0,2).join('&ensp;')}</i></nav><div class="top" style="--c:${s.c};--t:${s.t}"><svg viewBox="0 12 200 172" aria-hidden="true">${s.a}</svg><div class="tx"><b>${s.h}</b><u>${s.u}</u></div></div><div class="it" style="--c:${s.c}">${s.i.map(x=>`<span>${x}</span>`).join('')}</div>`};
-all('[name=biz],[name=dev]').forEach(i=>i.onchange=web);
-if(innerWidth<600)$('d-phone').checked=true;web();
 // live projects
 all('[name=kind]').forEach(i=>i.onchange=()=>all('#sitegrid a').forEach(a=>a.hidden=i.value!='all'&&a.dataset.kind!=i.value));
 // ad preview
