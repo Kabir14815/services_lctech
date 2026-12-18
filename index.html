@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Our services</title>
-<meta name="claude:search" content="Interactive services one-pager or brochure for a video, AI video, performance marketing and website studio. It opens on a fast showreel. Visitors watch a 35-second animated film about the four services, drag a slider to compare raw and edited footage, play eleven sample clips, work out ad numbers, resize a sample website and build a project brief to copy. Bold orange and white layout with large type.">
+<meta name="claude:search" content="Interactive services one-pager or brochure for a video, AI video, performance marketing and website studio. It opens on a fast showreel. Visitors watch a 35-second animated film about the four services, drag a slider to compare raw and edited footage, play eleven sample clips, pick a goal to preview a sample ad, resize a sample website and build a project brief to copy. Bold orange and white layout with large type.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#1c0f08);--ink:light-dark(#1d0f07,#fff3ea);--mute:light-dark(#6b5448,#cdb3a4);--line:light-dark(#e6d8cf,#4a3024);--hot:#ff5f1f;--on:#1d0f07;--tint:light-dark(#ffe6d9,#2d1a10);--tag:#ffe14a}
@@ -52,12 +52,14 @@ button,.btn{font:inherit;font-weight:700;min-height:46px;padding:10px 20px;borde
 figcaption{margin-top:10px;line-height:1.35}figcaption b{display:block}
 /* marketing */
 .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:clamp(28px,5vw,72px);align-items:start}
-.f{display:grid;grid-template-columns:1fr auto;gap:2px 12px;margin-top:18px}
-.f output{font-weight:800;font-variant-numeric:tabular-nums}.f input{grid-column:1/-1;width:100%;height:44px;margin:0;accent-color:var(--hot)}
-.fun{display:grid;gap:12px}
-.fun div{background:var(--hot);color:var(--on);border-radius:10px;padding:14px 10px;width:var(--w);min-width:126px;margin-inline:auto;text-align:center;transition:width .35s}
-.fun .big{display:block;font-size:clamp(28px,3.6vw,44px);font-variant-numeric:tabular-nums}
-.sum{display:flex;flex-wrap:wrap;gap:12px 40px;border-top:3px solid var(--ink);margin-top:22px;padding-top:16px}.sum b{display:block;font-size:26px;font-stretch:125%}
+.plan{margin:26px 0 0}.plan div{border-top:2px solid var(--line);padding:12px 0}.plan dt{font-weight:800;font-stretch:115%}.plan dd{margin:2px 0 0}
+.adbox{background:var(--hot);border-radius:14px;padding:clamp(20px,3vw,36px) 16px 14px;display:grid;justify-items:center}.adbox .note{color:var(--on)}
+.ad{width:min(310px,100%);height:560px;border:9px solid #1d0f07;border-radius:38px;overflow:hidden;background:#fff;color:#1b1b1b;display:flex;flex-direction:column;position:relative}
+.ad svg{display:block;width:100%;flex:1;min-height:0}.ad .who{display:flex;align-items:center;gap:10px;padding:18px 16px 10px;font-weight:700;line-height:1.2}.ad .who i{width:36px;height:36px;border-radius:50%;background:var(--c);color:var(--t);display:grid;place-items:center;font-style:normal;flex:none}.ad small{display:block;font-size:13px;font-weight:400;opacity:.8}
+.ad .hl{font-size:25px;font-weight:800;font-stretch:125%;line-height:1.08;letter-spacing:-.02em}.ad .go{display:block;text-align:center;font-weight:700;padding:13px;border-radius:10px;background:var(--c);color:var(--t)}
+.ad .full{flex:1;display:flex;flex-direction:column;background:var(--c);color:var(--t);min-height:0}.ad .full .tx{padding:8px 18px 22px;display:grid;gap:16px}.ad .full .go{background:var(--t);color:var(--c)}.ad .full .who i{background:var(--t);color:var(--c)}
+.ad .pic{height:250px;display:flex;background:var(--c)}.ad .tx{padding:16px;display:grid;gap:14px}
+.ad .q{margin:24px 14px 10px;border:2px solid #cfcfd4;border-radius:24px;padding:10px 16px}.ad .res{padding:12px 16px;border-top:1px solid #e3e3e6}.ad .res .hl{font-size:20px;color:var(--c);margin:6px 0}.ad .sk{padding:16px;border-top:1px solid #e3e3e6;display:grid;gap:9px}.ad .sk b{height:11px;border-radius:6px;background:#e7e7ea}
 .note{font-size:14px;color:var(--mute);margin-top:16px}
 /* web */
 .seg{display:flex;flex-wrap:wrap;gap:8px;border:0;padding:0;margin:0 0 14px}.seg legend{font-weight:700;margin-bottom:8px;padding:0}
@@ -108,7 +110,7 @@ textarea{font:inherit;font-size:17px;width:100%;min-height:96px;padding:12px;bor
 <div class="head" style="margin-top:clamp(44px,6vw,80px)"><h2>Four services, one team</h2><button id="anim">Pause animations</button></div><div class="svc">
 <a href="#brief" data-pick="s-edit"><video class="loop" src="media/loop1.mp4" poster="media/loop1.jpg" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video><h3>Video editing</h3><p>Cuts, captions, colour, music, sound and end cards for ads, reels and long videos.</p><span>Add to my brief</span></a>
 <a href="#work"><video class="loop" src="media/loop2.mp4" poster="media/loop2.jpg" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video><h3>AI video generation</h3><p>Presenters, 3D characters and product scenes made without a camera crew.</p><span>Watch samples</span></a>
-<a href="#marketing"><video class="loop" src="media/loop3.mp4" poster="media/loop3.jpg" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video><h3>Performance marketing</h3><p>Ad campaigns planned, run and improved against the enquiries and sales they bring in.</p><span>Try the calculator</span></a>
+<a href="#marketing"><video class="loop" src="media/loop3.mp4" poster="media/loop3.jpg" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video><h3>Performance marketing</h3><p>Ad campaigns planned, run and improved against the enquiries and sales they bring in.</p><span>See how ads work</span></a>
 <a href="#web"><video class="loop" src="media/loop4.mp4" poster="media/loop4.jpg" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video><h3>Websites and apps</h3><p>Designed and developed to work on every screen, from a single page to a full app.</p><span>Try a sample site</span></a>
 </div></section>
 
@@ -135,12 +137,11 @@ textarea{font:inherit;font-size:17px;width:100%;min-height:96px;padding:12px;bor
 <figure id="clip-marble" style="--r:.5625"><div class="v"><video src="media/marble.mp4" poster="media/marble.jpg" playsinline preload="none"></video><button>Play</button></div><figcaption><b>Marble showroom</b>AI video with a talking mascot</figcaption></figure>
 </div></section>
 
-<section class="band" id="marketing"><div class="two"><div><h2>See what your ad budget has to do</h2><p>Move the sliders to your own numbers. Our job is to push the cost per click down and the other rates up.</p>
-<div class="f"><label for="bud">Monthly ad budget</label><output id="o-bud"></output><input type="range" id="bud" min="100" max="10000" step="100" value="1500"></div>
-<div class="f"><label for="cpc">Cost per click</label><output id="o-cpc"></output><input type="range" id="cpc" min="0.1" max="10" step="0.1" value="1.5"></div>
-<div class="f"><label for="enq">Visitors who enquire</label><output id="o-enq"></output><input type="range" id="enq" min="1" max="30" step="1" value="6"></div>
-<div class="f"><label for="buy">Enquiries who buy</label><output id="o-buy"></output><input type="range" id="buy" min="1" max="60" step="1" value="15"></div></div>
-<div><div class="fun" id="fun" aria-live="polite"></div><div class="sum" id="sum"></div><p class="note">Starting values are examples. This is arithmetic on the numbers you choose, not a forecast or a promise of results.</p></div></div></section>
+<section class="band" id="marketing"><div class="two mid"><div><h2>Pick a goal, see your ad</h2><p>Every campaign starts with what you want more of. Choose one and see how we would run it.</p>
+<fieldset class="seg" style="margin-top:26px"><legend>I want more</legend><label><input type="radio" name="goal" id="g-msg" value="car" checked><span>Messages</span></label><label><input type="radio" name="goal" id="g-visit" value="jewel"><span>Store visits</span></label><label><input type="radio" name="goal" id="g-book" value="doc"><span>Bookings</span></label></fieldset>
+<fieldset class="seg"><legend>Show it as</legend><label><input type="radio" name="fmt" id="f-story" value="story" checked><span>Story</span></label><label><input type="radio" name="fmt" id="f-feed" value="feed"><span>Feed post</span></label><label><input type="radio" name="fmt" id="f-search" value="search"><span>Search result</span></label></fieldset>
+<dl class="plan" id="plan" aria-live="polite"></dl></div>
+<div class="adbox"><div class="ad" id="ad"></div><p class="note">Sample ads with made-up business names.</p></div></div></section>
 
 <section class="band tint" id="web"><div class="two"><div><h2>One website, every screen</h2><p>Pick a business and a screen. The layout rearranges itself, the way yours will.</p>
 <fieldset class="seg" style="margin-top:26px"><legend>Business</legend>
@@ -208,14 +209,6 @@ const loops=all('.loop'),seen=new Set();let moving=!calm;
 const sync=()=>{loops.forEach(l=>moving&&seen.has(l)?l.play().catch(()=>{}):l.pause());$('anim').textContent=moving?'Pause animations':'Play animations'};
 const io=new IntersectionObserver(es=>{es.forEach(e=>e.isIntersecting?seen.add(e.target):seen.delete(e.target));sync()},{threshold:.25});
 loops.forEach(l=>io.observe(l));$('anim').onclick=()=>{moving=!moving;sync()};sync();
-// calculator
-const n=(x,d=0)=>x.toLocaleString('en-US',{maximumFractionDigits:d,minimumFractionDigits:d});
-const calc=()=>{const [b,c,e,y]=['bud','cpc','enq','buy'].map(i=>+$(i).value);
- $('o-bud').value='$'+n(b);$('o-cpc').value='$'+n(c,2);$('o-enq').value=e+'%';$('o-buy').value=y+'%';
- const k=b/c,q=k*e/100,s=q*y/100,f=x=>n(x,x<10?1:0);
- $('fun').innerHTML=[['Clicks',k,100],['Enquiries',q,40+e],['Customers',s,28+y*.2]].map(([l,x,w])=>`<div style="--w:${w}%"><span class="big">${f(x)}</span>${l}</div>`).join('');
- $('sum').innerHTML=`<div><b>$${n(b/q,2)}</b>per enquiry</div><div><b>$${n(b/s,2)}</b>per customer</div>`};
-['bud','cpc','enq','buy'].forEach(i=>$(i).oninput=calc);calc();
 // sample site
 const sites={
 jewel:{n:'Aurelle',c:'#5a1030',t:'#ffe9d6',h:'Rings made for the day you’ll remember',u:'Book a viewing',i:['Engagement','Necklaces','Custom orders'],
@@ -225,9 +218,19 @@ doc:{n:'Dr. Maya Lin',c:'#0d5c63',t:'#eafffb',h:'See a doctor this week, without
 car:{n:'Northside Motors',c:'#1f3fae',t:'#fff',h:'Find your next car and drive it today',u:'See cars in stock',i:['New','Used','Financing'],
  a:'<ellipse cx="100" cy="143" rx="90" ry="8" fill="#142b7d"/><path d="M14 112q2-20 26-23l24-4q18-27 44-27h18q24 0 38 29 22 3 24 20v22q0 8-8 8H22q-8 0-8-8z" fill="#ff6b4a"/><path d="M74 85q13-18 32-18h2v20H74zM116 67h10q15 0 25 20h-35z" fill="#cfe6ff"/><path d="M14 118h174v11q0 8-8 8H22q-8 0-8-8z" fill="#d94a2b"/><circle cx="54" cy="134" r="18" fill="#101a3d"/><circle cx="54" cy="134" r="8" fill="#dfe6f5"/><circle cx="148" cy="134" r="18" fill="#101a3d"/><circle cx="148" cy="134" r="8" fill="#dfe6f5"/><path d="M176 98h11v9h-13z" fill="#fff0b0"/>'}};
 const web=()=>{const s=sites[document.querySelector('[name=biz]:checked').value];$('dev').style.setProperty('--dw',document.querySelector('[name=dev]:checked').value);
- $('site').innerHTML=`<nav style="color:${s.c}">${s.n}<i>${s.i.slice(0,2).join('&ensp;')}</i></nav><div class="top" style="--c:${s.c};--t:${s.t}"><svg viewBox="0 10 200 160" aria-hidden="true">${s.a}</svg><div class="tx"><b>${s.h}</b><u>${s.u}</u></div></div><div class="it" style="--c:${s.c}">${s.i.map(x=>`<span>${x}</span>`).join('')}</div>`};
+ $('site').innerHTML=`<nav style="color:${s.c}">${s.n}<i>${s.i.slice(0,2).join('&ensp;')}</i></nav><div class="top" style="--c:${s.c};--t:${s.t}"><svg viewBox="0 12 200 172" aria-hidden="true">${s.a}</svg><div class="tx"><b>${s.h}</b><u>${s.u}</u></div></div><div class="it" style="--c:${s.c}">${s.i.map(x=>`<span>${x}</span>`).join('')}</div>`};
 all('[name=biz],[name=dev]').forEach(i=>i.onchange=web);
 if(innerWidth<600)$('d-phone').checked=true;web();
+// ad preview
+const ads={
+car:{q:'cars for sale near me',l:'Northside Motors',h:'Your next car is waiting',d:'New and used cars, with a team that replies to you.',b:'Message us',p:[['Who sees it','People nearby who are looking for their next car.'],['What they see','A short video ad that ends with a message button.'],['What we keep improving','The ads that start real conversations get more of the budget.']]},
+jewel:{q:'jewellery shop near me',l:'Aurelle',h:'Come and try it on',d:'Rings, necklaces and custom orders in our showroom.',b:'Get directions',p:[['Who sees it','People close to your store, especially around festivals and weddings.'],['What they see','Your best pieces up close, with directions to your door.'],['What we keep improving','The designs and areas that bring people in get more of the budget.']]},
+doc:{q:'doctor near me',l:'Dr. Maya Lin',h:'See a doctor this week',d:'Check-ups, children’s visits and online appointments.',b:'Book a visit',p:[['Who sees it','People in your area who are searching for a doctor.'],['What they see','A clear, friendly introduction and a simple booking button.'],['What we keep improving','The ads and times of day that lead to bookings get more of the budget.']]}};
+const ad=()=>{const k=document.querySelector('[name=goal]:checked').value,f=document.querySelector('[name=fmt]:checked').value,x=ads[k],z=sites[k],E=$('ad');E.style.setProperty('--c',z.c);E.style.setProperty('--t',z.t);
+ const who=`<div class="who"><i>${k=='doc'?'M':x.l[0]}</i><div>${x.l}<small>Sponsored</small></div></div>`,art=`<svg viewBox="0 12 200 172" aria-hidden="true">${z.a}</svg>`,go=`<span class="go">${x.b}</span>`;
+ E.innerHTML=f=='story'?`<div class="full">${who}${art}<div class="tx"><div class="hl">${x.h}</div>${go}</div></div>`:f=='feed'?`${who}<div class="pic">${art}</div><div class="tx"><div class="hl">${x.h}</div><div>${x.d}</div>${go}</div>`:`<div class="q">${x.q}</div><div class="res"><small>Sponsored</small>${x.l}<div class="hl">${x.h}</div><div style="margin-bottom:14px">${x.d}</div>${go}</div>${'<div class="sk"><b style="width:40%"></b><b style="width:85%"></b><b style="width:65%"></b></div>'.repeat(2)}`;
+ $('plan').innerHTML=x.p.map(([a,b])=>`<div><dt>${a}</dt><dd>${b}</dd></div>`).join('')};
+all('[name=goal],[name=fmt]').forEach(i=>i.onchange=ad);ad();
 // brief
 const brief=()=>{const p=all('.many [type=checkbox]:checked'),ind=document.querySelector('[name=ind]:checked').value,more=$('more').value.trim();
  $('btitle').textContent=p.length?'Your brief':'Pick a service';
