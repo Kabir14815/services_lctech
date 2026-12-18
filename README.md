@@ -1,4 +1,4 @@
-# Our services
+# LCTech services
 
 Interactive one-page brochure for video editing, AI video generation, performance marketing, and website and app development.
 
@@ -19,7 +19,7 @@ It is a static page with no build step, so any static host works.
 - `Our_Services.pdf`: one-page A4 version, made from `pdf.html`
 - `film/`: source for the animated film, its music, the showreel and the PDF export
 
-To show contact details under the brief, set `CONTACT` near the top of the script in `index.html`.
+Contact details appear in the header and under the brief in `index.html`, in `EMAIL` in its script, and in `pdf.html`.
 
 ## Rebuild the media
 

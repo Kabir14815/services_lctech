@@ -1,12 +1,12 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Our services</title>
+<title>LCTech services</title>
 <meta name="claude:search" content="Interactive services one-pager or brochure for a video, AI video, performance marketing and website studio. It opens on a fast showreel. Visitors watch a 35-second animated film about the four services, drag a slider to compare raw and edited footage, play eleven sample clips, pick a goal to preview a sample ad, resize a sample website and build a project brief to copy. Bold orange and white layout with large type.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#1c0f08);--ink:light-dark(#1d0f07,#fff3ea);--mute:light-dark(#6b5448,#cdb3a4);--line:light-dark(#e6d8cf,#4a3024);--hot:#ff5f1f;--on:#1d0f07;--tint:light-dark(#ffe6d9,#2d1a10);--tag:#ffe14a}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
 html{scroll-behavior:smooth;scroll-padding-top:20px}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Archivo,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
 .band{padding:clamp(44px,6vw,88px) max(16px,calc((100vw - 1240px)/2),4vw)}
@@ -19,6 +19,9 @@ button,.btn{font:inherit;font-weight:700;min-height:46px;padding:10px 20px;borde
 :root[data-theme=dark] section:not(.hot) button.full{background:var(--hot);color:var(--on)}
 :focus-visible{outline:3px solid var(--ink);outline-offset:3px}.hot :focus-visible{outline-color:#fff}
 .row{display:flex;flex-wrap:wrap;gap:10px}
+/* header */
+.band.first{padding-top:20px}.top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:4px 28px;margin-bottom:clamp(24px,4vw,48px)}.top .big{font-size:28px}.top div{display:flex;flex-wrap:wrap;gap:0 24px}.top a,#contact a{color:inherit;font-weight:700;min-height:44px;display:inline-flex;align-items:center;text-underline-offset:4px}
+#contact b{display:block;font-size:21px;font-weight:800;font-stretch:125%}#contact a{margin-right:24px}
 /* hero */
 .hero{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center}
 .hero p{font-size:clamp(17px,1.6vw,20px);margin:18px 0 26px}
@@ -94,7 +97,7 @@ figcaption{margin-top:10px;line-height:1.35}figcaption b{display:block}
 .out pre{font:inherit;white-space:pre-wrap;margin:16px 0 22px;overflow-wrap:anywhere}
 .out .big{font-size:clamp(28px,3.4vw,42px)}
 #ok{min-height:1.5em;margin-top:10px;font-weight:700}
-#contact:empty{display:none}#contact{margin-top:12px;font-weight:700}
+#contact{margin-top:22px;padding-top:18px;border-top:2px solid var(--on)}
 textarea{font:inherit;font-size:17px;width:100%;min-height:96px;padding:12px;border:2px solid var(--ink);border-radius:8px;background:var(--bg);color:var(--ink);margin-top:8px}
 @media(max-width:900px){.svc{grid-template-columns:1fr 1fr}.two{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){.hero{grid-template-columns:minmax(0,1fr)}.row .btn{flex:1 1 auto}}
@@ -102,7 +105,7 @@ textarea{font:inherit;font-size:17px;width:100%;min-height:96px;padding:12px;bor
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style></head><body>
 <main>
-<section class="band hot"><div class="hero">
+<section class="band hot first"><header class="top"><span class="big">LCTech</span><div><a href="tel:+919306110677">+91 93061 10677</a><a href="mailto:infotech14815@gmail.com">infotech14815@gmail.com</a></div></header><div class="hero">
 <div><h1>Video, ads and websites that sell what you do</h1>
 <p>We edit footage, create videos with AI, run ad campaigns and build websites and apps. Starter packages are available.</p>
 <div class="row"><a class="btn full" href="#brief">Build your brief</a><a class="btn" href="#services">See what we do</a></div></div>
@@ -185,14 +188,12 @@ textarea{font:inherit;font-size:17px;width:100%;min-height:96px;padding:12px;bor
 <fieldset class="seg many"><legend>Your business</legend>
 <label><input type="radio" name="ind" id="i-car" value="a car dealership"><span>Dealership</span></label><label><input type="radio" name="ind" id="i-jewel" value="a jewellery business"><span>Jeweller</span></label><label><input type="radio" name="ind" id="i-doc" value="a medical practice"><span>Doctor</span></label><label><input type="radio" name="ind" id="i-fin" value="a finance company"><span>Finance</span></label><label><input type="radio" name="ind" id="i-oth" value="" checked><span>Something else</span></label></fieldset>
 <label for="more"><b>Anything else we should know?</b></label><textarea id="more" placeholder="Deadline, links, number of videos"></textarea></div>
-<div class="out"><div class="big" id="btitle"></div><pre id="msg"></pre><button class="full" id="copy">Copy brief</button><p id="ok" role="status"></p><p>Paste it in a reply to whoever sent you this page.</p><p id="contact"></p></div></div></section>
+<div class="out"><div class="big" id="btitle"></div><pre id="msg"></pre><div class="row"><a class="btn full" id="send" href="mailto:infotech14815@gmail.com">Email this brief</a><button id="copy">Copy brief</button></div><p id="ok" role="status"></p><div id="contact"><b>LCTech</b><a href="tel:+919306110677">+91 93061 10677</a><a href="mailto:infotech14815@gmail.com">infotech14815@gmail.com</a></div></div></div></section>
 </main>
 <script>
 {
-// Add your details here and they appear under the brief, e.g. 'WhatsApp +1 555 0100'
-const CONTACT='';
+const EMAIL='infotech14815@gmail.com';
 const $=i=>document.getElementById(i),all=s=>[...document.querySelectorAll(s)],calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
-$('contact').textContent=CONTACT;
 // compare
 let held=false;const v=$('cmpv'),cx=$('cv').getContext('2d'),poster=new Image();let src=poster;
 const draw=()=>{const x=$('cmp').value/100*720;$('bar').style.left=$('cmp').value+'%';
@@ -256,10 +257,10 @@ all('[name=goal],[name=fmt]').forEach(i=>i.onchange=ad);ad();
 const brief=()=>{const p=all('.many [type=checkbox]:checked'),ind=document.querySelector('[name=ind]:checked').value,more=$('more').value.trim();
  $('btitle').textContent=p.length?'Your brief':'Pick a service';
  $('msg').textContent=p.length?`Hi, ${ind?`I run ${ind} and `:''}I’m interested in:\n${p.map(x=>'• '+x.value).join('\n')}${more?'\n\n'+more:''}\n\nCan you send me the next steps?`:'Tick at least one service to write your brief.';
- $('copy').disabled=!p.length;$('ok').textContent=''};
+ $('copy').disabled=!p.length;$('send').hidden=!p.length;$('send').href=`mailto:${EMAIL}?subject=${encodeURIComponent('Project brief')}&body=${encodeURIComponent($('msg').textContent)}`;$('ok').textContent=''};
 all('.many input').forEach(i=>i.onchange=brief);$('more').oninput=brief;brief();
 all('[data-pick]').forEach(a=>a.addEventListener('click',()=>{$(a.dataset.pick).checked=true;brief()}));
-$('copy').onclick=async()=>{try{await navigator.clipboard.writeText($('msg').textContent);$('ok').textContent='Copied. Now paste it in your reply.'}catch{getSelection().selectAllChildren($('msg'));$('ok').textContent='Text selected. Press copy on your device.'}};
+$('copy').onclick=async()=>{try{await navigator.clipboard.writeText($('msg').textContent);$('ok').textContent='Copied. Now paste it in a message to us.'}catch{getSelection().selectAllChildren($('msg'));$('ok').textContent='Text selected. Press copy on your device.'}};
 }
 </script>
 <script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
